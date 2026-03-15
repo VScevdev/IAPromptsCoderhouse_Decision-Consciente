@@ -1,0 +1,9 @@
+# Entorno virtual
+venv/
+env/
+
+# Variables de entorno (Seguridad)
+.env
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
